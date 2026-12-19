@@ -614,7 +614,7 @@
                     <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
                     <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
                 </svg>
-                <span>Knjižnica</span>
+                <span>Knjižnica | Tadej Murn</span>
             </a>
             <nav class="meni" aria-label="Glavni meni">
                 <a href="{{ route('books.index') }}" @if (request()->routeIs('books.*')) aria-current="page" @endif>Knjige</a>
